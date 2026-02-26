@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "ct-rev-love-letter",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "e493bfcc-3bb3-48a2-83e9-1d9477912ca8",
+			"database_name": "ct-rev-love-letter-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
